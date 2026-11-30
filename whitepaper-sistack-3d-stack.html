@@ -76,7 +76,7 @@
         die, from the routed layout of both dies. A die-to-die data bit crosses one 9 µm-pitch hybrid bond.
         A reset enters from the package through a C4 bump and three TSVs, reaches a receiver on the
         accelerator die and continues through a hybrid bond to the processor die. With crosstalk, supply
-        noise and random jitter applied, both signals keep at least 945 mV of eye height and 0.97 UI of eye
+        noise and random jitter applied, both signals keep at least 949 mV of eye height and 0.99 UI of eye
         width at the 200 Mb/s design rate. The data bit stays open to 4 Gb/s and the reset to 8 Gb/s.</p>
     </div>
 
@@ -138,10 +138,10 @@
       <table>
         <thead><tr><th>Data rate</th><th>Data bit, noise-free</th><th>Data bit, with noise</th><th>Reset, noise-free</th><th>Reset, with noise</th></tr></thead>
         <tbody>
-          <tr><td>0.2 Gb/s (design rate)</td><td>950 mV · 0.99 UI</td><td>945 mV · 0.97 UI</td><td>949 mV · 0.99 UI</td><td>949 mV · 0.99 UI</td></tr>
-          <tr><td>2 Gb/s</td><td>950 mV · 0.95 UI</td><td>910 mV · 0.80 UI</td><td>949 mV · 0.96 UI</td><td>948 mV · 0.93 UI</td></tr>
-          <tr><td>4 Gb/s</td><td>949 mV · 0.91 UI</td><td>629 mV · 0.19 UI</td><td>886 mV · 0.91 UI</td><td>853 mV · 0.85 UI</td></tr>
-          <tr><td>8 Gb/s</td><td>closed</td><td>closed</td><td>339 mV · 0.53 UI</td><td>273 mV · 0.41 UI</td></tr>
+          <tr><td>0.2 Gb/s (design rate)</td><td>950 mV · 0.99 UI</td><td>955 mV · 0.99 UI</td><td>949 mV · 0.99 UI</td><td>949 mV · 0.99 UI</td></tr>
+          <tr><td>2 Gb/s</td><td>950 mV · 0.95 UI</td><td>940 mV · 0.95 UI</td><td>949 mV · 0.96 UI</td><td>948 mV · 0.93 UI</td></tr>
+          <tr><td>4 Gb/s</td><td>949 mV · 0.91 UI</td><td>936 mV · 0.88 UI</td><td>886 mV · 0.91 UI</td><td>853 mV · 0.85 UI</td></tr>
+          <tr><td>8 Gb/s</td><td>closed</td><td>closed</td><td>339 mV · 0.53 UI</td><td>274 mV · 0.41 UI</td></tr>
         </tbody>
       </table>
     </div>
@@ -149,21 +149,25 @@
       receiver; the reset at the processor-die receiver is within 1 mV and 0.01 UI of these values.</p>
     <figure>
       <div class="frame"><img src="assets/img/wp/sistack/eyes_typical.png" alt="Grid of eye diagrams at the typical corner, 25 degrees C, in the same layout as the slow-corner figure" loading="lazy" width="1860" height="1125"></div>
-      <figcaption>Typical corner, 25 °C. At 4 Gb/s the data bit keeps 848 mV and 0.41 UI with all noise
-        sources; at 8 Gb/s the reset keeps 572 mV and 0.70 UI.</figcaption>
+      <figcaption>Typical corner, 25 °C. At 4 Gb/s the data bit keeps 942 mV and 0.90 UI with all noise
+        sources, and it stays open at 8 Gb/s with 852 mV and 0.81 UI; the reset keeps 572 mV and 0.70 UI
+        at 8 Gb/s.</figcaption>
     </figure>
 
     <h2 id="results">Results at a glance</h2>
     <div class="keypoints">
-      <div class="kp"><div class="v">945 mV</div><div class="k">Smallest eye height at the 200 Mb/s design rate, all noise sources on, slow corner</div></div>
-      <div class="kp"><div class="v">0.97 UI</div><div class="k">Smallest eye width at the design rate, same conditions</div></div>
-      <div class="kp"><div class="v">4 Gb/s</div><div class="k">Highest rate with an open eye for the die-to-die data bit, slow corner</div></div>
-      <div class="kp"><div class="v">8 Gb/s</div><div class="k">Reset still open at both receivers, 273 mV and 0.41 UI, slow corner</div></div>
+      <div class="kp"><div class="v">949 mV</div><div class="k">Smallest eye height at the 200 Mb/s design rate, all noise sources on, slow corner</div></div>
+      <div class="kp"><div class="v">0.99 UI</div><div class="k">Smallest eye width at the design rate, same conditions</div></div>
+      <div class="kp"><div class="v">4 Gb/s</div><div class="k">Highest rate with an open eye for the die-to-die data bit, slow corner: 936 mV and 0.88 UI with all noise sources</div></div>
+      <div class="kp"><div class="v">8 Gb/s</div><div class="k">Reset still open at both receivers, 274 mV and 0.41 UI, slow corner</div></div>
     </div>
-    <p>Supply noise sets the jitter of the die-to-die data bit: its peak-to-peak jitter at the design rate
-      grows from 14 ps without noise to 174 ps with all sources, while the supply at its driver and receiver
-      cells moves between 0.85 and 1.07 V. Crosstalk sets the jitter of the reset, which stays near 20 ps
-      at the design rate.</p>
+    <p>The supply noise comes from a switching-activity run of the full stack power network, with the
+      current of every cell placed in its own timing window. At the driver and receiver cells the supply dips
+      by 11–12 mV below nominal. For the die-to-die data bit, supply noise, crosstalk and random jitter each
+      add a similar amount of jitter, and together they take the peak-to-peak jitter from 22 ps to 43 ps at
+      4 Gb/s. The data bit is limited by the speed of its driver cell rather than by noise: its eye is closed
+      at 8 Gb/s at the slow corner even without noise. Crosstalk sets the jitter of the reset, which stays
+      near 20 ps at the design rate.</p>
 
     <p class="note">Modeled results on a placed-and-routed research design; not silicon measurements.</p>
 
