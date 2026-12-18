@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WP-001: Fast Multi-Physics Checks for Chiplet Design Exploration | NoveetyAI</title>
+<meta name="description" content="IR drop, power integrity, electromigration, thermal, warpage and signal integrity on real chiplet systems in seconds to minutes, with accuracy chosen per question.">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img class="mark" src="assets/img/logo.svg" alt="">
+      <span>NoveetyAI</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Tools</a>
+      <a href="whitepapers.html">White Papers</a>
+      <a href="services.html">Services</a>
+      <a href="team.html">Team</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary btn-sm nav-cta" href="about.html#demo">Book a demo</a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<article class="paper wrap">
+
+  <header class="paper-head">
+    <a class="back no-print" href="whitepapers.html">&larr; All white papers</a>
+    <div class="eyebrow" style="margin:22px 0 0">White paper · Chiplet design space exploration</div>
+    <h1>Every physics check in minutes while the chiplet design is still open</h1>
+    <p class="lede" style="margin-top:14px">IR drop, power integrity, electromigration, thermal, warpage and
+      signal integrity on real placed-and-routed chiplet systems, each in seconds to minutes, with accuracy
+      chosen per question and checked against fine references.</p>
+    <div class="paper-meta">
+      <span><b>Noveety AI, Inc.</b></span>
+      <span>WP-001</span>
+      <span>December 2026</span>
+    </div>
+    <div class="btn-row no-print">
+      <button class="btn btn-primary btn-sm" type="button" onclick="window.print()">Download PDF</button>
+      <a class="btn btn-ghost btn-sm" href="about.html#contact">Request a demo</a>
+      <a class="btn btn-ghost btn-sm" href="products.html">Our tools →</a>
+    </div>
+  </header>
+
+  <div class="page-layout">
+    <nav class="contents" aria-label="Contents">
+      <p>Contents</p>
+      <a href="#abstract">Abstract</a>
+      <a href="#why">1. Why speed decides the design</a>
+      <a href="#stacks">2. One system, four ways to build it</a>
+      <a href="#minutes">3. Every check in minutes</a>
+      <a href="#compare">4. Comparing the four options</a>
+      <a href="#accuracy">5. Accuracy you can choose</a>
+      <a href="#results">6. Results at a glance</a>
+    </nav>
+    <div class="paper-body">
+
+    <div class="abstract" id="abstract">
+      <div class="ttl">Abstract</div>
+      <p>A chiplet system is decided early: how the dies connect, where the bumps go, how the power reaches
+        them. Each of those choices changes IR drop, electromigration, temperature, warpage and signal
+        quality at the same time. We ran all six checks on one processor-plus-accelerator system built four
+        ways, from the routed layout of both dies in a 32 nm process. The full thermal, IR and
+        electromigration chain takes 1.5 to 4.8 minutes per stack, a signal case takes 38 seconds, and a
+        warpage screen through the whole assembly process takes 4.6 minutes. Accuracy is chosen per
+        question: AI surrogates answer in milliseconds within 0.32 K and 0.38 %, and finer models reach
+        within 2.7 % of a 5 µm warpage reference that needs 13.8 hours.</p>
+    </div>
+
+    <figure>
+      <div class="frame"><img src="assets/img/wp/explore/stacks_3d.png" alt="Four 3D views of the same processor and accelerator system, coloured by temperature: on a silicon interposer, on an RDL interposer, on an RDL interposer with a silicon bridge, and face-to-face bonded" loading="lazy" width="1928" height="1300"></div>
+      <figcaption>The same two dies built four ways, coloured by temperature at 85 °C ambient. Each view is
+        the thermal model of the stack, cropped to the dies. Each panel has its own colour scale.</figcaption>
+    </figure>
+
+    <h2 id="why">Why speed decides the design</h2>
+    <p>Physics sign-off usually comes after the package and the dies are fixed, and a failure found then
+      costs a respin. During exploration the team needs the same answers for many options in a day:
+      which interposer, how many bumps, how wide the power straps, which driver for the die-to-die links.
+      That only works if each check runs in minutes on the real layout and the whole stack, and if the
+      answer is accurate enough to rank the options. Our checks are built for that step. They read the
+      routed dies and the package, model every connector, and pass results between the physics: the
+      temperature map sets the metal resistance for IR and the lifetime for electromigration, and the
+      process temperatures drive warpage.</p>
+
+    <h2 id="stacks">One system, four ways to build it</h2>
+    <p>The system pairs a processor die with an accelerator die. Both are placed and routed in a 32 nm
+      process and together draw 38.5 mW. We built four versions of the same system and ran every check on
+      each.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Option</th><th>How the dies connect</th></tr></thead>
+        <tbody>
+          <tr><td>Silicon interposer</td><td>Both dies on a silicon interposer with through-silicon vias</td></tr>
+          <tr><td>RDL interposer</td><td>Both dies on an organic redistribution-layer interposer</td></tr>
+          <tr><td>RDL + silicon bridge</td><td>An RDL interposer with an embedded silicon bridge under the die-to-die links: 774 micro-bumps, 62 bridge TSVs, 16 through-mold vias, 36 C4 bumps</td></tr>
+          <tr><td>Face-to-face bonded</td><td>The processor die hybrid-bonded face down onto the accelerator die</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="minutes">Every check in minutes</h2>
+    <p>The bridge version is the most complex of the four, so we use it to show the time of each check.
+      Every number below is the wall time of a full run on the whole stack, from the layout to the
+      result.</p>
+    <figure>
+      <div class="frame"><img src="assets/img/wp/explore/walltime.png" alt="Bar chart of wall time per check on the bridge stack: static IR 53 s, power integrity what-if 53 s, thermal 30 s, layout-level thermal map 4.4 min, electromigration 3.3 min, one signal integrity case 38 s, warpage screening 4.6 min, full thermal-IR-electromigration chain 4.8 min" loading="lazy" width="1538" height="642"></div>
+      <figcaption>Wall time of each check on the bridge stack. The chain runs thermal, then IR with the
+        temperature-dependent metal resistance, then electromigration on every power rail and connector.</figcaption>
+    </figure>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Check</th><th>What it found on the bridge stack</th><th>Wall time</th></tr></thead>
+        <tbody>
+          <tr><td>Static IR drop</td><td>14.8 mV worst on the processor die; 0.13 mV on the interposer side</td><td>53 s</td></tr>
+          <tr><td>Power integrity what-if</td><td>Worst drop rises from 14.8 to 45.7 mV when the current triples</td><td>53 s per level</td></tr>
+          <tr><td>Electromigration</td><td>7 rails at risk, all on the processor die; first failure after 446 years at nominal current; no connector at risk</td><td>3.3 min</td></tr>
+          <tr><td>Thermal</td><td>90.5 °C peak at 85 °C ambient</td><td>30 s; 4.4 min for a 6 µm layout-level map</td></tr>
+          <tr><td>Warpage</td><td>0.74 µm die-top bow in operation, after the full assembly sequence</td><td>4.6 min screening</td></tr>
+          <tr><td>Signal integrity</td><td>Two bridge links, 90 cases; the slowest link closes above 0.5 Gb/s as built</td><td>38 s per case</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figure>
+      <div class="frame"><img src="assets/img/wp/explore/ir_em_d.png" alt="Three maps of the bridge stack: IR drop on the processor die with a worst value of 14.8 mV, IR drop on the interposer with a worst value of 0.13 mV, and electromigration stress on the processor die with the seven rails at risk circled" loading="lazy" width="2418" height="706"></div>
+      <figcaption>IR drop on the processor die and on the interposer, and electromigration stress on the
+        processor die with the seven rails at risk circled. All metal layers are shown in one view.</figcaption>
+    </figure>
+    <p>The checks point to the same few places. The seven rails at risk are the narrow processor-die rails
+      that also carry the worst IR drop, so one change to the power straps fixes both. The physics-based
+      electromigration check gives these rails a first failure after 446 years, where a classical
+      current-density rule would flag them at 11.3 years. That difference keeps the team from widening rails
+      that do not need it. Coupled runs show the next step as well: on the silicon interposer at three times
+      the current, growing voids add 6.8 mV of IR drop, while Joule heating in the
+      power grid adds only 0.13 K. That chain takes 2.5 minutes.</p>
+    <figure>
+      <div class="frame"><img src="assets/img/wp/explore/si_whatif.png" alt="Eye height and eye width at the receiver versus data rate from 0.2 to 4 Gb/s for the slowest bridge link: as implemented, with the pins moved to the bumps, with a stronger driver, and with both changes" loading="lazy" width="1778" height="647"></div>
+      <figcaption>Signal what-ifs on the slowest bridge link, slow corner at 125 °C, with crosstalk, supply
+        noise and jitter. Each point is one 38-second run from driver cell to receiver cell.</figcaption>
+    </figure>
+    <p>For the die-to-die links the what-ifs give a design answer in minutes. As built, the slowest link
+      is open at 0.5 Gb/s and closed at 1 Gb/s. Moving its pins to the bumps helps; a stronger driver helps
+      more; with both changes the link keeps 836 mV of eye height at 2 Gb/s and stays open at 4 Gb/s.</p>
+
+    <h2 id="compare">Comparing the four options</h2>
+    <p>With every check in minutes, the four options can be compared side by side on the same day.</p>
+    <figure>
+      <div class="frame"><img src="assets/img/wp/explore/compare.png" alt="Four bar charts comparing the four options: peak temperature 90.3, 90.6, 90.5 and 88.2 °C; worst IR drop 16.6, 14.9, 14.8 and 6.7 mV; rails at electromigration risk 7, 7, 7 and 1; die-top bow 0.70, 1.01, 0.74 and 0.86 µm" loading="lazy" width="2098" height="546"></div>
+      <figcaption>The four options side by side, at 85 °C ambient and nominal current. The face-to-face
+        dies were re-implemented for that stack and draw 18.7 mW instead of 38.5 mW.</figcaption>
+    </figure>
+    <p>The three 2.5D options land within 0.3 °C and 2 mV of each other, so the choice among them is driven
+      by warpage and the die-to-die links. The RDL interposer bows the most: 1.01 µm at the die top in
+      operation and 9.1 µm in the interposer itself during assembly. Face-to-face bonding cuts the IR drop
+      by 2.5 times and leaves one rail at risk, but it shows its own warpage risk: the thinned stack curls
+      5.2 µm when free-standing and less than 0.03 µm on a carrier, which makes the carrier step part of
+      the design.</p>
+
+    <h2 id="accuracy">Accuracy you can choose</h2>
+    <p>Not every question needs the finest model. A ranking of ten options needs a fast answer; a final
+      corner check needs a fine one. Each of our checks offers several levels, and each level is measured
+      against a finer reference of the same physics.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Level</th><th>Use</th><th>Time</th><th>Accuracy against the reference</th></tr></thead>
+        <tbody>
+          <tr><td>AI surrogate, thermal</td><td>Sweeping many layouts or power maps</td><td>10.6 ms per map</td><td>0.32 K against the full thermal model</td></tr>
+          <tr><td>AI surrogate, warpage</td><td>Sweeping package options</td><td>19.4 ms per design</td><td>0.38 % against the full warpage model</td></tr>
+          <tr><td>Reduced power-grid model</td><td>Many current scenarios on one grid</td><td>up to 11.9× faster than the full grid</td><td>below 6 × 10<sup>−6</sup> relative error</td></tr>
+          <tr><td>Thermal, package grid</td><td>Every option, every power case</td><td>30 s</td><td>90.47 °C against 90.52 °C on a 6.4 µm grid; within 0.51 K of a full 3D finite-element reference in our published validation</td></tr>
+          <tr><td>Warpage, screening</td><td>First look at every assembly step</td><td>4.6 min</td><td>bow within 7.2 %</td></tr>
+          <tr><td>Warpage, explore</td><td>Ranking options with fine corners</td><td>1.4 h</td><td>bow within 3.6 %, die corners within 2.7 %</td></tr>
+          <tr><td>Warpage, detail</td><td>Final check</td><td>6.4 h</td><td>within 2.65 %</td></tr>
+          <tr><td>Warpage, reference</td><td>5 µm everywhere</td><td>13.8 h, 45.7 GB</td><td>reference</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figure>
+      <div class="frame"><img src="assets/img/wp/explore/warpage_tiers.png" alt="Top-surface bow of the bridge stack at six assembly states for the screening, explore and detail levels against the 5 µm reference, and the difference from the reference in percent, mostly within plus or minus 5 %" loading="lazy" width="2040" height="748"></div>
+      <figcaption>Warpage of the bridge stack through the assembly process at three levels against the 5 µm
+        reference. The screening level takes 4.6 minutes and the reference 13.8 hours.</figcaption>
+    </figure>
+
+    <h2 id="results">Results at a glance</h2>
+    <div class="keypoints">
+      <div class="kp"><div class="v">1.5–4.8 min</div><div class="k">Thermal, IR and electromigration chain on a full chiplet stack, from the routed layout</div></div>
+      <div class="kp"><div class="v">38 s</div><div class="k">One signal case from driver cell to receiver cell, with crosstalk, supply noise and jitter</div></div>
+      <div class="kp"><div class="v">4.6 min</div><div class="k">Warpage screen through every assembly step, bow within 7.2 % of a 13.8-hour reference</div></div>
+      <div class="kp"><div class="v">10–20 ms</div><div class="k">AI surrogate answers for thermal (0.32 K) and warpage (0.38 %)</div></div>
+    </div>
+    <p>Six checks that used to wait for sign-off now run inside the exploration loop. On one system built
+      four ways they found the rails to widen, the link to re-drive and the warpage step to watch, and they
+      ranked the four options in an afternoon.</p>
+
+    <p class="note">Modeled results on placed-and-routed research designs; not silicon measurements. Wall
+      times on one server.</p>
+
+    </div>
+  </div>
+
+</article>
+</main>
+
+
+
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a class="brand" href="index.html">
+          <img class="mark" src="assets/img/logo.svg" alt="">
+          <span>NoveetyAI</span>
+        </a>
+        <p>Adaptive physical reasoning for chiplets and advanced packaging: physics that knows where it
+          matters.</p>
+      </div>
+      <div>
+        <h5>Tools</h5>
+        <ul>
+          <li><a href="products.html#thermstack">ThermStack — thermal</a></li>
+          <li><a href="products.html#warpstack">WarpStack — warpage</a></li>
+          <li><a href="products.html#metalstack">MetalStack — electromigration</a></li>
+          <li><a href="products.html#gridstack">GridStack — power integrity</a></li>
+          <li><a href="sistack.html">SIStack — signal integrity</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="whitepapers.html">White papers</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Related Research</h5>
+        <ul>
+          <li><a href="https://vsclab.ece.ucr.edu/" target="_blank" rel="noopener">VSCLAB, UC Riverside</a></li>
+          <li><a href="https://sheldonucr.github.io/published_papers/" target="_blank" rel="noopener">Publications</a></li>
+          <li><a href="https://www.semiconductor-digest.com/silicon-meets-reality-why-physics-is-now-a-first-order-design-constraint-for-chips/" target="_blank" rel="noopener">Why physics is a first-order constraint</a></li>
+          <li><a href="https://www.3dincites.com/2024/10/iftle-607-why-nvidias-blackwell-is-having-issues-with-tsmc-cowos-l-technology/" target="_blank" rel="noopener">Blackwell, CoWoS-L and warpage</a></li>
+          <li><a href="mailto:noveetyai@noveetymanagement.com">noveetyai@noveetymanagement.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Noveety AI, Inc. All rights reserved.</span>
+      <span>Based on published UC Riverside research · Software independently implemented by Noveety AI, Inc.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

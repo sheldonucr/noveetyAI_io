@@ -23,6 +23,7 @@ for chiplet-based system-on-package design.
 | `whitepaper-thermstack-cold-plate.html` | ThermStack WP-109: liquid cold plate on a 950 W package, ThermStack-Flow + APR |
 | `whitepaper-warpstack-resolution.html` | WarpStack No. 04: resolution on demand, 10 µm at critical corners |
 | `sistack.html` | SIStack tool page, hosted on this site (no separate tool site): capabilities, exploration positioning, white papers, contact. Lights up *Tools* in the nav |
+| `whitepaper-chiplet-exploration.html` | WP-001 (company paper, no tool): fast IR/PI/EM/thermal/warpage/SI checks in chiplet exploration on the A/B/D/G8 stacks; wall time and accuracy against our own references only, no commercial tool names or comparisons. Figures from `chiplet_runs/reports/wp_explore/figs_public.py` |
 | `whitepaper-sistack-3d-stack.html` | SIStack WP-201: SI across a face-to-face 3D stack (data bit + package-fed reset, eyes 0.2–8 Gb/s). Customer facing: results only, no tool or library names |
 | `services.html` | Thermal, warpage and Power Integrity/IR/EM analysis and validation services. ChipletStack AI Agent (the agentic design platform) is a product, on `products.html#platform`, not a service |
 | `about.html` | Mission, "The shift" (industry citations, physics-is-the-gate), founder (Prof. Sheldon X.-D. Tan), research origins, roadmap (`#roadmap`), and the contact form and details (`#contact`, demo links at `#demo`) |
