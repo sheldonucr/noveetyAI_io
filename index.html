@@ -45,9 +45,9 @@
 <section class="hero grid-bg">
   <div class="wrap hero-grid">
     <div>
-      <a class="announce" href="products.html#ergodex">
+      <a class="announce" href="whitepaper-chiplet-exploration.html">
         <span class="new">New</span>
-        <span>GridStack is now callable from Ergodex AI →</span>
+        <span>White paper: every physics check in minutes during chiplet exploration →</span>
       </a>
       <h1>Physics that knows where it matters</h1>
       <p class="lead">Adaptive physical reasoning for chiplet and package design exploration. Choose the
@@ -109,6 +109,45 @@
     <span class="mark-txt">Claude · Codex · open-weight LLMs</span>
   </div>
 </div>
+
+<!-- ================= KEY MESSAGE: WP-001 ================= -->
+<section id="exploration">
+  <div class="wrap">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">Chiplet design space exploration</div>
+        <h2>Every physics check in minutes, while the design is still open.</h2>
+      </div>
+      <p>IR drop, power integrity, electromigration, thermal, warpage and signal integrity on one
+        placed-and-routed chiplet system built four ways: silicon interposer, RDL interposer, RDL with a
+        silicon bridge, and face-to-face bonded. Each option is checked and ranked in minutes, from the
+        routed layout of both dies.
+        <a href="whitepaper-chiplet-exploration.html">Read white paper WP-001 →</a></p>
+    </div>
+    <div class="evidence four">
+      <div><strong>1.5–4.8 min</strong><span><b>thermal → IR → EM on a full stack</b>Every power rail and
+        connector, with the temperature map feeding the metal resistance and the lifetime.</span></div>
+      <div><strong>38 s</strong><span><b>one signal case, driver to receiver</b>Crosstalk, supply noise and
+        jitter included. One driver and pin change took a die-to-die link from 0.5 to 2 Gb/s.</span></div>
+      <div><strong>4.6 min</strong><span><b>warpage through every assembly step</b>Bow within 7.2 % of a
+        5 µm reference that takes 13.8 hours.</span></div>
+      <div><strong>10–20 ms</strong><span><b>AI surrogate answers</b>Thermal within 0.32 K and warpage within
+        0.38 % of the full models, for sweeping many options.</span></div>
+    </div>
+    <figure class="feature-fig">
+      <div class="frame"><img src="assets/img/wp/explore/compare.png" alt="Four bar charts comparing the four ways to build the system: peak temperature 90.3, 90.6, 90.5 and 88.2 °C; worst IR drop 16.6, 14.9, 14.8 and 6.7 mV; rails at electromigration risk 7, 7, 7 and 1; die-top bow 0.70, 1.01, 0.74 and 0.86 µm" loading="lazy" width="2098" height="546"></div>
+      <figcaption>The four options side by side at 85 °C ambient, each from minutes of run time. Face-to-face
+        bonding cuts the IR drop 2.5 times and leaves one rail at risk; its re-implemented dies draw 18.7 mW
+        instead of 38.5 mW.</figcaption>
+    </figure>
+    <div class="btn-row" style="margin-top:22px">
+      <a class="btn btn-primary" href="whitepaper-chiplet-exploration.html">Read the white paper</a>
+      <a class="btn btn-ghost" href="about.html#demo">Run it on your design</a>
+    </div>
+    <p class="form-note" style="margin-top:14px">Modeled results on placed-and-routed research designs in a
+      32 nm process; not silicon measurements. Wall times on one server.</p>
+  </div>
+</section>
 
 <!-- ================= ADAPTIVE PHYSICAL REASONING ================= -->
 <section class="section-alt" id="adaptive">
