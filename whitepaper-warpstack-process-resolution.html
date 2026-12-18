@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WarpStack White Paper No. 07: Resolution on Demand Through the Assembly Process | NoveetyAI</title>
+<meta name="description" content="WarpStack resolution on demand through a full assembly process: package bow in 4.6 minutes within 7% of a uniform 5 um model that takes 13.8 hours, and every die corner within 2.7% in 1.4 hours with 5 um at the critical corners.">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img class="mark" src="assets/img/logo.svg" alt="">
+      <span>NoveetyAI</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Tools</a>
+      <a href="whitepapers.html">White Papers</a>
+      <a href="services.html">Services</a>
+      <a href="team.html">Team</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary btn-sm nav-cta" href="about.html#demo">Book a demo</a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="t-warp">
+<article class="paper wrap">
+
+  <header class="paper-head">
+    <a class="back no-print" href="whitepapers.html">&larr; All white papers</a>
+    <div class="eyebrow" style="margin:22px 0 0">White paper · Resolution on demand</div>
+    <h1>Resolution on demand through the assembly process</h1>
+    <p class="lede" style="margin-top:14px">Package bow in minutes and die-corner warpage at 5 µm in about an hour, followed through every step of the assembly on one server.</p>
+    <div class="paper-meta">
+      <span><b>Noveety AI, Inc.</b></span>
+      <span>White paper No. 07</span>
+      <span>December 2026</span>
+    </div>
+    <div class="btn-row no-print">
+      <button class="btn btn-primary btn-sm" type="button" onclick="window.print()">Download PDF</button>
+      <a class="btn btn-ghost btn-sm" href="about.html#contact">Request a demo</a>
+      <a class="btn btn-ghost btn-sm" href="https://sheldonucr.github.io/warpstack_io/" target="_blank" rel="noopener">Tool feature and capabilities details ↗</a>
+    </div>
+  </header>
+
+  <div class="page-layout">
+    <nav class="contents" aria-label="Contents">
+      <p>Contents</p>
+      <a href="#abstract">Abstract</a>
+      <a href="#tiers">1. One package, five resolutions</a>
+      <a href="#package">2. Package warpage</a>
+      <a href="#corners">3. Die corners</a>
+      <a href="#explore">4. Design-space exploration</a>
+      <a href="#buys">5. What this buys you</a>
+    </nav>
+    <div class="paper-body">
+
+    <div class="abstract" id="abstract">
+      <div class="ttl">Abstract</div>
+      <p>Warpage questions come at two scales. The package bow decides assembly yield and board attach; the
+        warpage at each die corner decides where micro-bumps and the interposer edge are loaded. A uniform fine
+        mesh answers both and is slow. WarpStack lets you choose the resolution, and with it the wall time, for
+        each question. On a CPU and accelerator package on an RDL interposer with an embedded Si bridge,
+        followed through its full assembly process, a 4.6-minute screening run gives the package bow within
+        7&nbsp;% of a uniform 5 µm model that takes 13.8 hours. Adding 5 µm resolution at the critical die corners
+        brings every corner within 2.7&nbsp;% of that reference in every process state, in 1.4 hours and a tenth of
+        the memory. Designers can screen many package options in minutes and spend hours only on the few that
+        remain.</p>
+    </div>
+    <div class="keypoints">
+      <div class="kp"><div class="v">4.6 min</div><div class="k">package warpage through the full process, 180× faster than a uniform 5 µm model</div></div>
+      <div class="kp"><div class="v">10×</div><div class="k">faster and 10× less memory with 5 µm at the critical die corners</div></div>
+      <div class="kp"><div class="v">2.7&nbsp;%</div><div class="k">worst die-corner difference from the 5 µm reference, every process state</div></div>
+      <div class="kp"><div class="v">3.6&nbsp;%</div><div class="k">worst package-bow difference in the same 1.4-hour run</div></div>
+    </div>
+
+    <h2 id="tiers">Pick the answer you need and the time you can spend</h2>
+    <p>The package is package D of <a href="https://sheldonucr.github.io/warpstack_io/whitepaper-process-bridge-3d.html" target="_blank" rel="noopener">white paper No. 06</a>:
+      a CPU chiplet and an accelerator chiplet on four RDL layers over a mold core with an embedded Si bridge,
+      overmolded, joined to an organic substrate with C4 bumps and underfill, and reflowed for BGA attach.
+      Every run below follows the same assembly sequence (die bond → overmold → C4 → underfill → BGA →
+      operation) with the same materials; only the resolution changes.</p>
+    <figure>
+      <div class="frame"><img src="assets/img/wp/warpstack/wp07_cost.png" alt="Horizontal bar charts of wall time and peak memory for five resolutions of the same package: screening at 50 µm 4.6 minutes and 1.1 GB; explore at 25 µm with 5 µm corners 1.4 hours and 4.6 GB; fine corners at 2 µm 2.0 hours and 7.3 GB; detail at 11 µm with 5 µm corners 6.4 hours and 11.7 GB; reference at 5 µm everywhere 13.8 hours and 45.7 GB" loading="lazy"></div>
+      <figcaption>Wall time and memory on one server: the same package and the same process at five resolutions. Logarithmic bars; the reference is a uniform 5 µm model.</figcaption>
+    </figure>
+
+    <h3>The resolution tiers</h3>
+    <p class="tcap">Accuracy as the worst difference from the 5 µm reference over six process states.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Tier</th><th>Package grid</th><th>Die corners</th><th>Wall time</th><th>Peak memory</th><th>Faster</th><th>Package bow</th><th>Die corners</th></tr></thead>
+        <tbody>
+          <tr><td>Screening</td><td>50 µm everywhere</td><td>–</td><td>4.6&nbsp;min</td><td>1.1&nbsp;GB</td><td>180×</td><td>within&nbsp;7.2&nbsp;%</td><td>shape&nbsp;only</td></tr>
+          <tr><td><b>Explore</b></td><td>25 µm package grid</td><td>5 µm at six die corners</td><td>1.4&nbsp;h</td><td>4.6&nbsp;GB</td><td>9.9×</td><td>within&nbsp;3.6&nbsp;%</td><td>within&nbsp;2.7&nbsp;%</td></tr>
+          <tr><td>Fine corners</td><td>23 µm package grid</td><td>2 µm at three die corners</td><td>2.0&nbsp;h</td><td>7.3&nbsp;GB</td><td>6.9×</td><td>within&nbsp;4.0&nbsp;%</td><td>within&nbsp;3.5&nbsp;%</td></tr>
+          <tr><td>Detail</td><td>11 µm package grid</td><td>5 µm at three die corners</td><td>6.4&nbsp;h</td><td>11.7&nbsp;GB</td><td>2.2×</td><td>within&nbsp;2.6&nbsp;%</td><td>within&nbsp;2.7&nbsp;%</td></tr>
+          <tr><td>Reference</td><td>5 µm everywhere</td><td>(3.7 million unknowns)</td><td>13.8&nbsp;h</td><td>45.7&nbsp;GB</td><td>1×</td><td>–</td><td>–</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The package bow is the peak-to-peak warpage of the whole top and bottom surfaces. The die-corner
+      difference compares the local surface over a 100 µm region at each die corner with the reference, as a
+      share of that region's local warpage. WarpStack chooses the critical die corners itself, ranked by their
+      stress and warpage, and fits as many as the time budget allows: two hours for Explore and Fine corners,
+      eight hours for Detail.</p>
+
+    <h2 id="package">The whole-package answer in minutes</h2>
+    <p>A 50 µm grid already captures the shape of the package and its bow at every step of the assembly. It
+      is the resolution for comparing many package options: mold thickness, die placement, underfill,
+      substrate.</p>
+    <figure>
+      <div class="frame"><img src="assets/img/wp/warpstack/wp07_maps.png" alt="Three color maps of the package top-surface warpage in operation at 50 µm, 25 µm and 5 µm resolution, with the CPU, accelerator and interposer outlines; the patterns are the same and the bow is 2.15, 2.24 and 2.31 µm" loading="lazy"></div>
+      <figcaption>Top surface in operation (85 °C): the same saddle shape at 50 µm (4.6 min), on the 25 µm package grid of the Explore tier, and at 5 µm everywhere (13.8 h).</figcaption>
+    </figure>
+    <figure>
+      <div class="frame"><img src="assets/img/wp/warpstack/wp07_3d.png" alt="Two 3D surface views of the package top surface in operation, at 50 µm and at 5 µm resolution; the shapes are the same" loading="lazy"></div>
+      <figcaption>Top surface in operation, height exaggerated. Left: 4.6 minutes. Right: 13.8 hours.</figcaption>
+    </figure>
+    <h3>Bow through the assembly process</h3>
+    <figure>
+      <div class="frame"><img src="assets/img/wp/warpstack/wp07_process.png" alt="Line charts of the package top-surface bow over six process states for the 5 µm reference and the 50, 25 and 11 µm package grids, and their difference from the reference; all differences within 7.2 percent and within 3.6 percent for 25 µm and finer" loading="lazy"></div>
+      <figcaption>Left: top-surface bow after die bond, after overmold, at the C4 reflow peak, after underfill cure, at the BGA reflow peak and in operation. Right: difference from the 5 µm reference.</figcaption>
+    </figure>
+    <p>The bow rises after the overmold and the underfill cure and nearly vanishes at the reflow peaks; every
+      resolution follows these swings. The 50 µm grid stays within 7.2&nbsp;% of the reference in every state, the
+      25 µm grid within 3.6&nbsp;% and the 11 µm grid within 2.6&nbsp;%.</p>
+
+    <h2 id="corners">Fine resolution only where the dies end</h2>
+    <p>The warpage changes fastest at the die corners, where the stiff Si meets the mold and the interposer. A
+      coarse grid smooths this step out. WarpStack refines only these regions and drives each one from the
+      package solution at every process step.</p>
+    <figure>
+      <div class="frame"><img src="assets/img/wp/warpstack/wp07_corners.png" alt="Line chart on a log scale of the worst die-corner difference from the 5 µm reference over six process states: 50 µm screening 15 to 40 percent, 25 µm package grid alone 8 to 40 percent, explore and detail tiers with 5 µm corners between 1.2 and 2.7 percent" loading="lazy"></div>
+      <figcaption>Worst die-corner difference through the process. The 50 µm grid and the 25 µm package grid alone are off by up to 40&nbsp;% at the die corners. With 5 µm corners every state stays within 3&nbsp;%.</figcaption>
+    </figure>
+    <figure>
+      <div class="frame"><img src="assets/img/wp/warpstack/wp07_zoom.png" alt="Close-up of one accelerator die corner after die bond: color maps of the local warpage for the 5 µm reference, the 25 µm package grid alone and the explore tier with 5 µm corners, and a profile across the die edge where the explore curve lies on the reference" loading="lazy"></div>
+      <figcaption>An accelerator die corner after die bond, 300 µm across. The 25 µm grid alone puts the die edge in the wrong place and is 19&nbsp;% off; with 5 µm at the corner the difference is 1&nbsp;%.</figcaption>
+    </figure>
+    <p>The refined corners also carry the stress. The average stress in each layer of a corner region matches
+      the 5 µm reference within 1.1&nbsp;% in every state, so the same run that gives the corner warpage also gives
+      the micro-bump and interface loads there.</p>
+
+    <h2 id="explore">Minutes for the many, hours for the few</h2>
+    <p>In the time of one uniform 5 µm run, about 180 screening runs fit on the same server, or about ten
+      Explore runs. A typical study screens every option, explores the short list and keeps the detailed runs
+      for the final candidates.</p>
+    <h3>A study in three steps</h3>
+    <p class="tcap">Package D timings, one server.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Step</th><th>Resolution</th><th>Time per option</th><th>What it answers</th></tr></thead>
+        <tbody>
+          <tr><td><b>Screen</b></td><td>50 µm everywhere</td><td>4.6&nbsp;min</td><td>Package bow and shape through the process</td></tr>
+          <tr><td>Explore</td><td>25 µm package, 5 µm die corners</td><td>1.4&nbsp;h</td><td>Die-corner warpage, layer stress at the corners</td></tr>
+          <tr><td>Detail</td><td>11 µm package, 5 µm die corners</td><td>6.4&nbsp;h</td><td>Package bow within 2.6&nbsp;%, corners within 2.7&nbsp;%</td></tr>
+          <tr><td>Fine corners</td><td>2 µm at chosen corners</td><td>2.0&nbsp;h</td><td>The sharpest die edges in finer detail</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><a href="whitepaper-warpstack-resolution.html">White paper No. 04</a> shows the same idea on a large
+      accelerator package, with 10 µm at five critical corners in 5.4 minutes. This paper follows a full
+      assembly process and measures each resolution against a uniform 5 µm model.</p>
+
+    <h2 id="buys">What this buys you</h2>
+    <p>Screen a package option in minutes, keep the few that pass, and look at their die corners at 5 µm in
+      about an hour each, on one server. The resolution follows the question: whole-package bow for the early
+      trade-offs, die-corner warpage and stress for the options that remain, a finer package grid when it is
+      time to sign off. Every tier runs the full assembly process with the same materials, so the answers line
+      up from the first screen to the last check.</p>
+    <p class="note"><b>Scope of this study.</b> The chiplets are a CPU core and an accelerator laid out in a
+      32 nm-class process and assembled into each package with an in-house chiplet builder. Material
+      properties are public or library values, not vendor data. The packages have no lid, stiffener or board.
+      Bow is the peak-to-peak out-of-plane deformation of each surface, each measured from the shape it had
+      when that surface was formed. None of these numbers is a prediction of shipping hardware. All runs use
+      WarpStack on one dual-socket server; the 5 µm reference is a uniform WarpStack model of the same package
+      and process. Wall times are end to end and include the choice of the die corners.</p>
+
+    </div>
+  </div>
+
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a class="brand" href="index.html">
+          <img class="mark" src="assets/img/logo.svg" alt="">
+          <span>NoveetyAI</span>
+        </a>
+        <p>Adaptive physical reasoning for chiplets and advanced packaging: physics that knows where it
+          matters.</p>
+      </div>
+      <div>
+        <h5>Tools</h5>
+        <ul>
+          <li><a href="products.html#thermstack">ThermStack — thermal</a></li>
+          <li><a href="products.html#warpstack">WarpStack — warpage</a></li>
+          <li><a href="products.html#metalstack">MetalStack — electromigration</a></li>
+          <li><a href="products.html#gridstack">GridStack — power integrity</a></li>
+          <li><a href="sistack.html">SIStack — signal integrity</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="whitepapers.html">White papers</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Related Research</h5>
+        <ul>
+          <li><a href="https://vsclab.ece.ucr.edu/" target="_blank" rel="noopener">VSCLAB, UC Riverside</a></li>
+          <li><a href="https://sheldonucr.github.io/published_papers/" target="_blank" rel="noopener">Publications</a></li>
+          <li><a href="https://www.semiconductor-digest.com/silicon-meets-reality-why-physics-is-now-a-first-order-design-constraint-for-chips/" target="_blank" rel="noopener">Why physics is a first-order constraint</a></li>
+          <li><a href="https://www.3dincites.com/2024/10/iftle-607-why-nvidias-blackwell-is-having-issues-with-tsmc-cowos-l-technology/" target="_blank" rel="noopener">Blackwell, CoWoS-L and warpage</a></li>
+          <li><a href="mailto:noveetyai@noveetymanagement.com">noveetyai@noveetymanagement.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Noveety AI, Inc. All rights reserved.</span>
+      <span>Based on published UC Riverside research · Software independently implemented by Noveety AI, Inc.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
