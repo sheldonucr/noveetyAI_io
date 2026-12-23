@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thermal, Warpage, SI/PI and IR/EM Analysis Services | NoveetyAI</title>
-<meta name="description" content="NoveetyAI thermal, warpage and stress, SI/PI, and IR/EM analysis and validation services for 2.5D/3D chiplet designs and commercial assembly processes, covering warpage, bump creep, CPI bump cracks and interface delamination, and thermal-cycling fatigue, with resolution on demand at hot spots and critical corners. SI/PI covers impedance, insertion loss, return loss, crosstalk, eye diagrams, BER, PDN impedance Z(f) and IR-drop at die, package and PCB level.">
+<title>Warpage, SI/PI, Thermal and IR/EM Analysis Services | NoveetyAI</title>
+<meta name="description" content="NoveetyAI warpage and stress, SI/PI, thermal, and IR/EM analysis and validation services for 2.5D/3D chiplet designs and commercial assembly processes, covering warpage, bump creep, CPI bump cracks and interface delamination, and thermal-cycling fatigue, with resolution on demand at hot spots and critical corners. SI/PI covers impedance, insertion loss, return loss, crosstalk, eye diagrams, BER, PDN impedance Z(f) and IR-drop at die, package and PCB level.">
 <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,13 +41,13 @@
   <div class="wrap">
     <div class="eyebrow">Services</div>
     <h1>Multiphysics analysis, run by the team that builds the engines</h1>
-    <p class="lede" style="margin-top:16px">Thermal, warpage and stress, and SI/PI analysis, and IR/EM
+    <p class="lede" style="margin-top:16px">Warpage and stress, SI/PI and thermal analysis, and IR/EM
       analysis and validation for 2.5D/3D chiplet designs. Send us your design files and your questions. We build the model, run the analysis, and hand back results your team
       can act on.</p>
     <div class="pill-row">
-      <a class="pill" href="#thermal">Thermal analysis</a>
       <a class="pill" href="#warpage">Warpage and stress analysis</a>
       <a class="pill" href="#sipi">SI/PI analysis</a>
+      <a class="pill" href="#thermal">Thermal analysis</a>
       <a class="pill" href="#irem">IR/EM analysis and validation</a>
     </div>
   </div>
@@ -56,56 +56,6 @@
 <!-- ========== THE SERVICES ========== -->
 <section>
   <div class="wrap">
-
-    <article class="tool-detail" id="thermal">
-      <div class="head">
-        <img class="logo" src="assets/img/thermstack.svg" alt="">
-        <div class="title-block">
-          <div class="domain eyebrow" style="margin:0 0 4px">Service · ThermStack</div>
-          <h2>Thermal analysis</h2>
-          <div class="sub">Find the limiting hot spot and the margin behind it, on chip, package and board
-            together.</div>
-        </div>
-        <a class="btn btn-primary btn-sm" href="about.html#contact">Request this service</a>
-      </div>
-      <div class="cols">
-        <div>
-          <p>Package architecture, power allocation and cooling choices are linked, and hot spots are far
-            smaller than the package they sit on. We keep the whole package in the model and resolve the
-            hot spots on demand.</p>
-          <ul class="feature-list" style="margin-top:20px">
-            <li><b>Full-package temperature maps</b> — static and transient, on the real structure, with cross-sections and buried layers.</li>
-            <li><b>Hot spots resolved on demand</b> — fine resolution where it matters, demonstrated from 20 µm on a full package to 50 nm at layout level.</li>
-            <li><b>Chip, package and board in one model</b> — see what a chip-only model misses, such as voltage-regulator heating on the board.</li>
-            <li><b>Air and liquid cooling</b> — ThermStack-Flow solves the air or water flow together with the heat in the package and board: natural and forced air, and liquid cold plates (<a href="whitepaper-thermstack-air-cooling.html">WP-108</a>, <a href="whitepaper-thermstack-cold-plate.html">WP-109</a>).</li>
-            <li><b>Workload and cooling studies</b> — compare power and cooling scenarios, with ThermStack-GNN for repeated design-space sweeps.</li>
-          </ul>
-          <div class="btn-row">
-            <a class="btn btn-ghost btn-sm" href="whitepaper-thermstack-resolution.html">Resolution on demand paper →</a>
-            <a class="btn btn-ghost btn-sm" href="whitepaper-thermstack-layout.html">Layout-level paper →</a>
-            <a class="btn btn-ghost btn-sm" href="whitepaper-thermstack-module.html">Chip, package and board paper →</a>
-          </div>
-        </div>
-        <aside>
-          <div class="metric-panel">
-            <div class="ttl">What we need from you</div>
-            <ul class="feature-list" style="margin-top:10px">
-              <li>Design files: 3Dblox, GDSII, IPC-2581, ODB++ or ECXML</li>
-              <li>Power maps as CSV, static or time-varying</li>
-              <li>Cooling: air flow, cold plate or heat sink, and your thermal limit</li>
-            </ul>
-          </div>
-          <div class="metric-panel" style="margin-top:16px">
-            <div class="ttl">What you get back</div>
-            <ul class="feature-list" style="margin-top:10px">
-              <li>Interactive 2D/3D temperature views</li>
-              <li>Hot-spot locations and thermal margins</li>
-              <li>Maps and data for your design review</li>
-            </ul>
-          </div>
-        </aside>
-      </div>
-    </article>
 
     <article class="tool-detail" id="warpage">
       <div class="head">
@@ -227,6 +177,56 @@
               <li>IR-drop on the main power rails</li>
               <li>Side-by-side comparison of materials</li>
               <li>For a PCB, an HTML report with pass/fail eye margins</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </article>
+
+    <article class="tool-detail" id="thermal">
+      <div class="head">
+        <img class="logo" src="assets/img/thermstack.svg" alt="">
+        <div class="title-block">
+          <div class="domain eyebrow" style="margin:0 0 4px">Service · ThermStack</div>
+          <h2>Thermal analysis</h2>
+          <div class="sub">Find the limiting hot spot and the margin behind it, on chip, package and board
+            together.</div>
+        </div>
+        <a class="btn btn-primary btn-sm" href="about.html#contact">Request this service</a>
+      </div>
+      <div class="cols">
+        <div>
+          <p>Package architecture, power allocation and cooling choices are linked, and hot spots are far
+            smaller than the package they sit on. We keep the whole package in the model and resolve the
+            hot spots on demand.</p>
+          <ul class="feature-list" style="margin-top:20px">
+            <li><b>Full-package temperature maps</b> — static and transient, on the real structure, with cross-sections and buried layers.</li>
+            <li><b>Hot spots resolved on demand</b> — fine resolution where it matters, demonstrated from 20 µm on a full package to 50 nm at layout level.</li>
+            <li><b>Chip, package and board in one model</b> — see what a chip-only model misses, such as voltage-regulator heating on the board.</li>
+            <li><b>Air and liquid cooling</b> — ThermStack-Flow solves the air or water flow together with the heat in the package and board: natural and forced air, and liquid cold plates (<a href="whitepaper-thermstack-air-cooling.html">WP-108</a>, <a href="whitepaper-thermstack-cold-plate.html">WP-109</a>).</li>
+            <li><b>Workload and cooling studies</b> — compare power and cooling scenarios, with ThermStack-GNN for repeated design-space sweeps.</li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn-ghost btn-sm" href="whitepaper-thermstack-resolution.html">Resolution on demand paper →</a>
+            <a class="btn btn-ghost btn-sm" href="whitepaper-thermstack-layout.html">Layout-level paper →</a>
+            <a class="btn btn-ghost btn-sm" href="whitepaper-thermstack-module.html">Chip, package and board paper →</a>
+          </div>
+        </div>
+        <aside>
+          <div class="metric-panel">
+            <div class="ttl">What we need from you</div>
+            <ul class="feature-list" style="margin-top:10px">
+              <li>Design files: 3Dblox, GDSII, IPC-2581, ODB++ or ECXML</li>
+              <li>Power maps as CSV, static or time-varying</li>
+              <li>Cooling: air flow, cold plate or heat sink, and your thermal limit</li>
+            </ul>
+          </div>
+          <div class="metric-panel" style="margin-top:16px">
+            <div class="ttl">What you get back</div>
+            <ul class="feature-list" style="margin-top:10px">
+              <li>Interactive 2D/3D temperature views</li>
+              <li>Hot-spot locations and thermal margins</li>
+              <li>Maps and data for your design review</li>
             </ul>
           </div>
         </aside>
