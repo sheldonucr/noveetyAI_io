@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NoveetyAI — Adaptive Physical Reasoning for Chiplets and Advanced Packaging</title>
-<meta name="description" content="Not just always-on physics: physics that knows where it matters. NoveetyAI brings fast, coupled electrical, thermal and mechanical analysis to design exploration and early evaluation of chiplets and advanced packages, with the resolution, compute and memory each design question needs.">
-<meta property="og:title" content="NoveetyAI — Physics That Knows Where It Matters">
-<meta property="og:description" content="Adaptive physical reasoning for chiplet and package design exploration. Resolution on demand: the resolution, compute and memory each design question needs, with accuracy sufficient for the decision.">
+<title>NoveetyAI — Fast Multiphysics Solvers for AI-Powered Chiplet Design</title>
+<meta name="description" content="AI can generate thousands of chip designs; physics decides which ones work. NoveetyAI's fast multiphysics solvers check chip, chiplet and advanced package designs in minutes, for AI-powered EDA flows and early design exploration.">
+<meta property="og:title" content="NoveetyAI — AI can generate thousands of designs. Physics decides which ones work.">
+<meta property="og:description" content="Fast multiphysics solvers for AI-powered EDA: thermal, warpage, electromigration, power and signal integrity for chip, chiplet and advanced package design.">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,27 +41,18 @@
 </header>
 
 
-<!-- ================= HERO ================= -->
+<!-- ================= 1. HERO ================= -->
 <section class="hero grid-bg">
   <div class="wrap hero-grid">
     <div>
-      <a class="announce" href="whitepaper-chiplet-exploration.html">
-        <span class="new">New</span>
-        <span>White paper: every physics check in minutes during chiplet exploration →</span>
-      </a>
-      <h1>Physics that knows where it matters</h1>
-      <p class="lead">Adaptive physical reasoning for chiplet and package design exploration. Choose the
-        resolution, compute and memory each question needs and still get accuracy you can decide on, from
-        the first architecture study to high-resolution sign-off.</p>
+      <div class="eyebrow">Physics that knows where it matters</div>
+      <h1>AI can generate thousands of designs. Physics decides which ones work.</h1>
+      <p class="lead">NoveetyAI's fast multiphysics solvers check chip, chiplet and advanced package designs
+        in minutes, so AI-powered EDA flows can explore more and choose with confidence.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="about.html#demo">Book a demo</a>
-        <a class="btn btn-ghost" href="#adaptive">How it works</a>
+        <a class="btn btn-ghost" href="#exploration">See the results</a>
       </div>
-      <ul class="hero-checks">
-        <li>Electrical, thermal and mechanical, coupled</li>
-        <li>Resolution, compute and memory on demand</li>
-        <li>Plugs into your existing flow</li>
-      </ul>
     </div>
 
     <div>
@@ -96,80 +87,93 @@
   </div>
 </section>
 
-<!-- ================= WORKS WITH ================= -->
-<div class="works">
-  <div class="wrap works-row">
-    <span class="lbl">Plugs into</span>
-    <span class="mark-txt">3Dblox</span>
-    <span class="mark-txt">GDSII</span>
-    <span class="mark-txt">IPC-2581 · ODB++</span>
-    <span class="mark-txt">OpenROAD</span>
-    <span class="mark-txt">Commercial EDA flows</span>
-    <a class="mark-txt" href="https://ergodex.ai/" target="_blank" rel="noopener">Ergodex AI</a>
-    <span class="mark-txt">Claude · Codex · open-weight LLMs</span>
+<!-- ================= 2. KEY MESSAGE ================= -->
+<section class="keymsg" id="ai-eda">
+  <div class="wrap">
+    <div class="eyebrow">Why physics, why now</div>
+    <h2>The bottleneck has moved from creating designs to knowing which ones will physically&nbsp;work.</h2>
+    <div class="keymsg-grid">
+      <article>
+        <div class="phase-lbl">Generate</div>
+        <h3>Creating designs is cheap</h3>
+        <p>AI proposes more floorplans, stacks and packages than any team can check.</p>
+      </article>
+      <article>
+        <div class="phase-lbl">Check</div>
+        <h3>Checking the physics is hard</h3>
+        <p>Heat, stress, power and signals are coupled, and full-resolution solvers are too slow to run on
+          every candidate.</p>
+      </article>
+      <article class="on">
+        <div class="phase-lbl">Decide</div>
+        <h3>NoveetyAI closes the gap</h3>
+        <p>Fast solvers give every candidate a physical answer, at the resolution the decision needs, while
+          the design can still change.</p>
+      </article>
+    </div>
+    <div class="keymsg-foot">
+      <p><b>AI should speed up physics-based evaluation, not replace it.</b> That makes fast multiphysics
+        solvers a key enabling technology for AI-powered EDA, across chip, chiplet and advanced package
+        design.</p>
+      <p class="src">Further reading<br><a href="https://semiengineering.com/physics-matters-more-in-ai-driven-eda/" target="_blank" rel="noopener">"Physics Matters More In AI-Driven EDA", Semiconductor Engineering, December 2026 ↗</a></p>
+    </div>
   </div>
-</div>
+</section>
 
-<!-- ================= KEY MESSAGE: WP-T001 ================= -->
+<!-- ================= 3. PROOF ================= -->
 <section id="exploration">
   <div class="wrap">
     <div class="section-heading">
       <div>
-        <div class="eyebrow">Chiplet design space exploration</div>
+        <div class="eyebrow">Results</div>
         <h2>Every physics check in minutes, while the design is still open.</h2>
       </div>
-      <p>IR drop, power integrity, electromigration, thermal, warpage and signal integrity on one
-        placed-and-routed chiplet system built four ways: silicon interposer, RDL interposer, RDL with a
-        silicon bridge, and face-to-face bonded. Each option is checked and ranked in minutes, from the
-        routed layout of both dies.
+      <p>One placed-and-routed chiplet system, built four ways, with thermal, warpage, electromigration,
+        power and signal integrity checked for each option.
         <a href="whitepaper-chiplet-exploration.html">Read white paper WP-T001 →</a></p>
     </div>
     <div class="evidence four">
-      <div><strong>1.5–4.8 min</strong><span><b>thermal → IR → EM on a full stack</b>Every power rail and
-        connector, with the temperature map feeding the metal resistance and the lifetime.</span></div>
-      <div><strong>38 s</strong><span><b>one signal case, driver to receiver</b>Crosstalk, supply noise and
-        jitter included. One driver and pin change took a die-to-die link from 0.5 to 2 Gb/s.</span></div>
-      <div><strong>4.6 min</strong><span><b>warpage through every assembly step</b>Bow within 7.2 % of a
-        5 µm reference that takes 13.8 hours.</span></div>
-      <div><strong>10–20 ms</strong><span><b>AI surrogate answers</b>Thermal within 0.32 K and warpage within
-        0.38 % of the full models, for sweeping many options.</span></div>
+      <div><strong>1.5–4.8 min</strong><span><b>thermal → IR → EM</b>Full stack, every power rail and
+        connector.</span></div>
+      <div><strong>38 s</strong><span><b>one signal case</b>Driver to receiver, with crosstalk, supply noise
+        and jitter.</span></div>
+      <div><strong>4.6 min</strong><span><b>warpage through assembly</b>Bow within 7.2&nbsp;% of a 5&nbsp;µm
+        reference that takes 13.8 hours.</span></div>
+      <div><strong>10–20 ms</strong><span><b>AI surrogate answers</b>Within 0.32&nbsp;K (thermal) and
+        0.38&nbsp;% (warpage) of the full models.</span></div>
     </div>
-    <figure class="feature-fig">
-      <div class="frame"><img src="assets/img/wp/explore/compare.png" alt="Four bar charts comparing the four ways to build the system: peak temperature 90.3, 90.6, 90.5 and 88.2 °C; worst IR drop 16.6, 14.9, 14.8 and 6.7 mV; rails at electromigration risk 7, 7, 7 and 1; die-top bow 0.70, 1.01, 0.74 and 0.86 µm" loading="lazy" width="2098" height="546"></div>
-      <figcaption>The four options side by side at 85 °C ambient, each from minutes of run time. Face-to-face
-        bonding cuts the IR drop 2.5 times and leaves one rail at risk; its re-implemented dies draw 18.7 mW
-        instead of 38.5 mW.</figcaption>
-    </figure>
-    <div class="btn-row" style="margin-top:22px">
-      <a class="btn btn-primary" href="whitepaper-chiplet-exploration.html">Read the white paper</a>
-      <a class="btn btn-ghost" href="about.html#demo">Run it on your design</a>
+    <div class="proof-row" id="measured">
+      <p class="lbl">And fine resolution on full accelerator packages, on one machine</p>
+      <a href="whitepaper-thermstack-resolution.html"><strong>20 µm</strong><span>on all eight compute dies in
+        56&nbsp;min and 106&nbsp;GB <b>ThermStack WP-104 →</b></span></a>
+      <a href="whitepaper-warpstack-resolution.html"><strong>10 µm</strong><span>at five critical corners in
+        5.4&nbsp;min and 27&nbsp;GB <b>WarpStack No. 04 →</b></span></a>
+      <a href="whitepaper-thermstack-module.html"><strong>974 W</strong><span>chip, package and board in one
+        model, 1&nbsp;h&nbsp;20&nbsp;min <b>ThermStack WP-105 →</b></span></a>
     </div>
-    <p class="form-note" style="margin-top:14px">Modeled results on placed-and-routed research designs in a
-      32 nm process; not silicon measurements. Wall times on one server.</p>
+    <p class="form-note" style="margin-top:16px">Modeled results, not silicon measurements: research designs in
+      a 32 nm process, and accelerator packages with synthetic layouts or power maps. Run times depend on
+      hardware.</p>
   </div>
 </section>
 
-<!-- ================= ADAPTIVE PHYSICAL REASONING ================= -->
+<!-- ================= 4. HOW IT WORKS ================= -->
 <section class="section-alt" id="adaptive">
   <div class="wrap">
     <div class="section-heading">
       <div>
-        <div class="eyebrow">Adaptive physical reasoning</div>
+        <div class="eyebrow">How it works · Adaptive physical reasoning</div>
         <h2>Not just always-on physics. Physics that knows where it matters.</h2>
       </div>
-      <p>Running physics everywhere, all the time, at one resolution spends most of the compute on regions
-        that cannot fail, and is too slow to explore with. Adaptive physical reasoning puts fidelity where
-        the physics is hard, at the resolution you ask for, so each design question gets an answer accurate
-        enough to decide on, at the compute and memory you choose to spend.</p>
+      <p>Fidelity goes where the physics is hard, so each design question gets an answer accurate enough to
+        decide on, at the compute and memory you choose to spend.</p>
     </div>
-
     <div class="adapt-grid">
       <article class="adapt-card">
         <div class="tag-line">Resolution on demand</div>
         <h3>Fine where it fails, coarse where it can't</h3>
-        <p>The whole package stays in the model. Fine resolution goes where you need it: hot spots, die
-          corners, the gaps between dies. Everything else stays coarse, so you decide how fine to go on
-          the machine you have.</p>
+        <p>The whole package stays in the model. Fine resolution goes to the hot spots, die corners and gaps
+          you care about.</p>
         <div class="art">
           <img src="assets/img/wp/thermstack/apr_20um_overview.png"
                alt="Full-package temperature map beside the hottest compute die resolved at 20 µm" loading="lazy">
@@ -177,13 +181,10 @@
             scale). Modeled package, synthetic power maps.</p>
         </div>
       </article>
-
       <article class="adapt-card">
         <div class="tag-line">Fidelity on demand</div>
         <h3>The right model for each question</h3>
-        <p>A GNN physics foundational model screens thousands of candidates in milliseconds. APR then explores the
-          design space at the right resolution, with detail only where the decision depends on it, and full
-          resolution signs off. Each question uses the cheapest model that is accurate enough to decide.</p>
+        <p>Screen widely, explore quickly, and keep full resolution for the few designs that remain.</p>
         <div class="art">
           <div class="ladder">
             <div class="rung">
@@ -194,178 +195,74 @@
             <div class="esc">final candidates move up</div>
             <div class="rung top">
               <span class="lv">L2</span>
-              <span class="nm">Right resolution with APR<small>adaptive physical reasoning: fast design exploration, detail only where it matters</small></span>
+              <span class="nm">Right resolution with APR<small>adaptive physical reasoning: detail only where it matters</small></span>
               <span class="sp">explore</span>
             </div>
             <div class="esc">promising candidates move up</div>
             <div class="rung">
               <span class="lv">L1</span>
-              <span class="nm">GNN physics foundational model<small>fast screening of thousands of candidates</small></span>
+              <span class="nm">GNN physics foundational model<small>thousands of candidates, milliseconds each</small></span>
               <span class="sp">screen</span>
             </div>
           </div>
         </div>
       </article>
     </div>
-
-    <p class="adapt-claim">Fidelity and compute stop being a trade-off made once per project.
-      <b>They are decided on demand: per region, per candidate, per question.</b></p>
   </div>
 </section>
 
-<!-- ================= MEASURED ================= -->
-<section id="measured">
-  <div class="wrap">
-    <div class="section-heading">
-      <div>
-        <div class="eyebrow">Resolution on demand, measured</div>
-        <h2>Terabyte-scale analysis, on one machine.</h2>
-      </div>
-      <p>Uniform grids fine enough to see these features need terabytes of memory. Three new white papers
-        show the same resolution on full accelerator packages, on a single machine.
-        <a href="whitepapers.html">All white papers →</a></p>
-    </div>
-    <div class="evidence">
-      <div><strong>20 µm</strong><span><b>on all eight compute dies</b>56 min and 106 GB on one CPU server,
-        where a uniform grid is estimated at about 15 TB.</span>
-        <a class="text-link" href="whitepaper-thermstack-resolution.html">ThermStack WP-104 →</a></div>
-      <div><strong>10 µm</strong><span><b>at five critical corners</b>5.4 min and 27 GB on one desktop, where a
-        uniform mesh is projected at about 25 TB. Warpage within 0.2% of the converged reference.</span>
-        <a class="text-link" href="whitepaper-warpstack-resolution.html">WarpStack No. 04 →</a></div>
-      <div><strong>974 W</strong><span><b>chip, package and board in one model</b>Hottest compute die at 50 µm in
-        1 h 20 min and 110 GB, straight from the design files.</span>
-        <a class="text-link" href="whitepaper-thermstack-module.html">ThermStack WP-105 →</a></div>
-    </div>
-    <p class="form-note" style="margin-top:14px">Modeled accelerator packages with synthetic layouts or power
-      maps, not vendor data. Uniform-grid figures are estimates and projections, not solved runs. Results
-      will differ on other hardware.</p>
-  </div>
-</section>
-
-<!-- ================= WHY NOVEETYAI ================= -->
-<section class="section-alt">
-  <div class="wrap">
-    <div class="section-heading">
-      <div>
-        <div class="eyebrow">Why NoveetyAI</div>
-        <h2>Built for how chiplets actually fail.</h2>
-      </div>
-      <p>Advanced packages fail where physics couples, and the cheapest time to find out is early, while
-        the design can still change.</p>
-    </div>
-    <div class="capabilities three">
-      <article class="capability">
-        <div class="number">01 · Coupled physics</div>
-        <h3>Electrical, thermal and mechanical, coupled</h3>
-        <p>IR-drop heats the die, heat ages the wires, mismatch bends the package. Thermal, warpage,
-          electromigration, power-integrity and signal-integrity engines work together, so real temperature maps drive
-          reliability instead of a uniform-die guess.</p>
-      </article>
-      <article class="capability">
-        <div class="number">02 · Exploration speed</div>
-        <h3>Fast enough to explore, accurate enough to decide</h3>
-        <p>AI and reduced-order models sweep thousands of candidates, and resolution on demand adds detail
-          only where a decision hinges on it. Fast answers are checked against full-resolution solves, with
-          the accuracy published in our white papers.</p>
-      </article>
-      <article class="capability">
-        <div class="number">03 · Your flow</div>
-        <h3>Plugs into what you run</h3>
-        <p>Start from the files your teams already have: 3Dblox, GDSII, IPC-2581 and ODB++ in, structured
-          results out. Works with OpenROAD, commercial EDA flows and agentic platforms such as Ergodex AI.
-          Explore early, then sign off at high resolution here or in the flow you already use.</p>
-      </article>
-    </div>
-    <div class="cite-block" id="ai-eda">
-      <p class="quote">AI makes it cheap to generate many chip designs, so the bottleneck moves to judging
-        which ones will physically work.</p>
-      <p class="gloss">AI should speed up physics-based evaluation, not replace it. As a result, NoveetyAI's
-        fast multiphysics solvers are a key enabling technology for AI-powered EDA flows, across chip, chiplet
-        and advanced package design.</p>
-      <span class="attrib">NoveetyAI's view · Further reading</span>
-      <span class="source"><a href="https://semiengineering.com/physics-matters-more-in-ai-driven-eda/"
-        target="_blank" rel="noopener">"Physics Matters More In AI-Driven EDA" — Semiconductor Engineering,
-        December 2026 ↗</a></span>
-    </div>
-  </div>
-</section>
-
-<!-- ================= ENGINES ================= -->
+<!-- ================= 5. TOOLS ================= -->
 <section id="tools">
   <div class="wrap">
     <div class="section-heading">
       <div>
-        <div class="eyebrow">The engines</div>
-        <h2>A complete multiphysics portfolio for 3D IC design exploration and sign-off</h2>
+        <div class="eyebrow">Multiphysics tools</div>
+        <h2>One portfolio for the physics that decides a 3D IC.</h2>
       </div>
-      <p>Thermal, warpage, electromigration, power integrity and signal integrity. Every engine pairs fast
-        AI and reduced-order models with a full-resolution solver, and every analysis is a CLI call
-        ChipletStack AI Agent can make inside an optimization loop.</p>
+      <p>Each tool pairs fast AI or reduced-order models with a full-resolution solver, and runs on its own or
+        inside an AI-driven flow. <a href="products.html">Compare all tools →</a></p>
     </div>
-    <div class="capabilities">
-      <article class="capability">
-        <div class="engine-head">
-          <img src="assets/img/thermstack.svg" alt="">
-          <div><div class="number">Thermal analysis</div><h3>ThermStack</h3></div>
-        </div>
-        <p>Temperature fields from chip, package and board design files, with hot spots resolved on demand and air and liquid cooling solved by CFD.</p>
-        <div class="levels"><span class="ref">Resolution on demand</span><span>ThermStack-Flow CFD</span><span>Chip + package + board</span><span>ThermStack-GNN</span></div>
-        <div class="links">
-          <a class="text-link" href="products.html#thermstack">Learn more →</a>
-        </div>
-      </article>
-      <article class="capability">
-        <div class="engine-head">
-          <img src="assets/img/warpstack.svg" alt="">
-          <div><div class="number">Thermal-mechanical stress</div><h3>WarpStack</h3></div>
-        </div>
-        <p>Package warpage and corner stress in one run, from millisecond design sweeps to full-resolution checks.</p>
-        <div class="levels"><span class="ref">Resolution on demand</span><span>WarpStack-GNN</span><span>WarpStack-MOR</span></div>
-        <div class="links">
-          <a class="text-link" href="products.html#warpstack">Learn more →</a>
-        </div>
-      </article>
-      <article class="capability">
-        <div class="engine-head">
-          <img src="assets/img/metalstack.svg" alt="">
-          <div><div class="number">Electromigration</div><h3>MetalStack</h3></div>
-        </div>
-        <p>Electromigration, thermomigration and IR-drop solved together, with lifetime prediction.</p>
-        <div class="levels"><span>Coupled EM / TM / IR</span><span>Real thermal maps</span><span>Lifetime prediction</span></div>
-        <div class="links">
-          <a class="text-link" href="products.html#metalstack">Learn more →</a>
-        </div>
-      </article>
-      <article class="capability">
-        <div class="engine-head">
-          <img src="assets/img/gridstack.svg" alt="">
-          <div><div class="number">Power integrity</div><h3>GridStack</h3></div>
-        </div>
-        <p>Dynamic IR-drop on full-chip grids and power impedance Z(f) analysis in the frequency domain.</p>
-        <div class="levels"><span>Dynamic IR-drop</span><span>Power impedance Z(f)</span><span>Ergodex AI integration</span></div>
-        <div class="links">
-          <a class="text-link" href="products.html#gridstack">Learn more →</a>
-        </div>
-      </article>
-      <article class="capability capability-wide">
-        <div class="engine-head">
-          <img src="assets/img/sistack.svg" alt="">
-          <div><div class="number">Signal integrity</div><h3>SIStack</h3></div>
-        </div>
-        <p>Signal integrity for 2.5D/3D chiplet designs: full-wave, quasi-static and PEEC extraction, AI
-          geometry-to-RLC extraction, and eye-diagram and BER analysis with crosstalk, supply noise and jitter,
-          for fast design exploration.</p>
-        <div class="levels"><span>AI geometry-to-RLC extraction</span><span>Fast circuit simulation</span><span class="ref">Field solvers, 2D and 3D</span></div>
-        <div class="links">
-          <a class="text-link" href="sistack.html">Learn more →</a>
-          <a class="text-link" href="whitepaper-sistack-3d-stack.html">3D stack SI paper →</a>
-        </div>
-      </article>
+    <div class="tool-row">
+      <a class="tool-mini" href="products.html#thermstack">
+        <img src="assets/img/thermstack.svg" alt="">
+        <span class="number">Thermal · CFD</span>
+        <h3>ThermStack</h3>
+        <p>Temperature from chip, package and board design files, with air and liquid cooling.</p>
+        <span class="more">Learn more →</span>
+      </a>
+      <a class="tool-mini" href="products.html#warpstack">
+        <img src="assets/img/warpstack.svg" alt="">
+        <span class="number">Warpage · Stress</span>
+        <h3>WarpStack</h3>
+        <p>Package warpage and die-corner stress, through the full assembly process.</p>
+        <span class="more">Learn more →</span>
+      </a>
+      <a class="tool-mini" href="products.html#metalstack">
+        <img src="assets/img/metalstack.svg" alt="">
+        <span class="number">Electromigration</span>
+        <h3>MetalStack</h3>
+        <p>EM, thermomigration and IR-drop solved together, with lifetime prediction.</p>
+        <span class="more">Learn more →</span>
+      </a>
+      <a class="tool-mini" href="products.html#gridstack">
+        <img src="assets/img/gridstack.svg" alt="">
+        <span class="number">Power integrity</span>
+        <h3>GridStack</h3>
+        <p>Dynamic IR-drop on full-chip grids and power impedance Z(f) analysis.</p>
+        <span class="more">Learn more →</span>
+      </a>
+      <a class="tool-mini" href="sistack.html">
+        <img src="assets/img/sistack.svg" alt="">
+        <span class="number">Signal integrity</span>
+        <h3>SIStack</h3>
+        <p>Extraction, eye diagrams and BER for 2.5D/3D links, with full-wave, quasi-static and PEEC solvers.</p>
+        <span class="more">Learn more →</span>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- ================= THE LOOP ================= -->
+<!-- ================= 6. AGENT ================= -->
 <section class="section-alt" id="loop">
   <div class="wrap">
     <div class="section-heading">
@@ -373,9 +270,8 @@
         <div class="eyebrow">ChipletStack AI Agent</div>
         <h2>An engineered loop, not a prompted one.</h2>
       </div>
-      <p>ChipletStack AI Agent is our agentic design flow. Set the objectives once. Agents propose candidates, our engines evaluate each at the resolution
-        it needs, and a separate agent re-checks the best ones at higher resolution before the loop hands
-        them on.</p>
+      <p>Set the objectives once. Agents propose candidates, our solvers evaluate each one, and a separate
+        agent re-checks the best at higher resolution.</p>
     </div>
     <div class="diagram">
       <svg viewBox="0 0 1160 720" role="img"
@@ -500,10 +396,20 @@
               transform="rotate(-90 130 440)">OPTIMIZE — NOT MET, ITERATE</text>
       </svg>
     </div>
+    <div class="works-row in-section">
+      <span class="lbl">Plugs into</span>
+      <span class="mark-txt">3Dblox</span>
+      <span class="mark-txt">GDSII</span>
+      <span class="mark-txt">IPC-2581 · ODB++</span>
+      <span class="mark-txt">OpenROAD</span>
+      <span class="mark-txt">Commercial EDA flows</span>
+      <a class="mark-txt" href="https://ergodex.ai/" target="_blank" rel="noopener">Ergodex AI</a>
+      <span class="mark-txt">Claude · Codex · open-weight LLMs</span>
+    </div>
   </div>
 </section>
 
-<!-- ================= CONTACT ================= -->
+<!-- ================= 7. CONTACT ================= -->
 <section class="contact-band">
   <div class="wrap">
     <div class="contact-inner grid-bg">

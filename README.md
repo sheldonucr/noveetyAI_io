@@ -10,7 +10,7 @@ for chiplet-based system-on-package design.
 
 | File | Purpose |
 |---|---|
-| `index.html` | Homepage — mission, three pillars (coupled physics · exploration speed · your flow), problem, agentic-loop diagram, engine cards, headline results, white-paper teaser, advisors, CTA. Keep it lean: technical depth belongs in the white papers. |
+| `index.html` | Homepage, seven sections: hero, key message (AI generates designs, physics decides), results, how it works, tools, ChipletStack AI Agent, contact. Keep it lean: replace content rather than append, and leave technical depth to the white papers. |
 | `products.html` | Tools overview — coupled-effects → engine map, a summary block per engine (ThermStack/WarpStack link to their white papers; MetalStack/GridStack keep full detail until their papers exist) |
 | `whitepapers.html` | White Papers index — one card per paper, then one card per tool series (all five tools) |
 | `whitepaper-thermstack.html` | ThermStack white paper (methods, validation on 8 IEEE 3Dblox packages, ThermStack-AI) |
