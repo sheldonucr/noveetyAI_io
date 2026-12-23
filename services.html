@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thermal and Warpage Analysis Services | NoveetyAI</title>
-<meta name="description" content="NoveetyAI thermal, warpage and stress, and power integrity/IR/EM validation services for 2.5D/3D chiplet designs and commercial assembly processes, covering warpage, bump creep, CPI bump cracks and interface delamination, and thermal-cycling fatigue, with resolution on demand at hot spots and critical corners.">
+<title>Thermal, Warpage, SI/PI and IR/EM Analysis Services | NoveetyAI</title>
+<meta name="description" content="NoveetyAI thermal, warpage and stress, SI/PI, and IR/EM analysis and validation services for 2.5D/3D chiplet designs and commercial assembly processes, covering warpage, bump creep, CPI bump cracks and interface delamination, and thermal-cycling fatigue, with resolution on demand at hot spots and critical corners. SI/PI covers impedance, insertion loss, return loss, crosstalk, eye diagrams, BER, PDN impedance Z(f) and IR-drop at die, package and PCB level.">
 <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,14 +40,15 @@
 <section class="page-hero grid-bg">
   <div class="wrap">
     <div class="eyebrow">Services</div>
-    <h1>Thermal and warpage analysis, run by the team that builds the engines</h1>
-    <p class="lede" style="margin-top:16px">Thermal, warpage and stress analysis, and Power Integrity/IR/EM
+    <h1>Multiphysics analysis, run by the team that builds the engines</h1>
+    <p class="lede" style="margin-top:16px">Thermal, warpage and stress, and SI/PI analysis, and IR/EM
       analysis and validation for 2.5D/3D chiplet designs. Send us your design files and your questions. We build the model, run the analysis, and hand back results your team
       can act on.</p>
     <div class="pill-row">
       <a class="pill" href="#thermal">Thermal analysis</a>
       <a class="pill" href="#warpage">Warpage and stress analysis</a>
-      <a class="pill" href="#irem">Power Integrity/IR/EM analysis and validation</a>
+      <a class="pill" href="#sipi">SI/PI analysis</a>
+      <a class="pill" href="#irem">IR/EM analysis and validation</a>
     </div>
   </div>
 </section>
@@ -155,12 +156,89 @@
       </div>
     </article>
 
+    <article class="tool-detail" id="sipi">
+      <div class="head">
+        <img class="logo" src="assets/img/sistack.svg" alt="">
+        <div class="title-block">
+          <div class="domain eyebrow" style="margin:0 0 4px">Service · SIStack, GridStack and PCBStack</div>
+          <h2>SI/PI analysis</h2>
+          <div class="sub">Signal and power integrity at the die, package (chiplet) and PCB levels, across the
+            substrate and board materials you are considering.</div>
+        </div>
+        <a class="btn btn-primary btn-sm" href="about.html#contact">Request this service</a>
+      </div>
+      <div class="cols">
+        <div>
+          <p>Material, stack-up and routing set how much of a signal reaches the receiver and how
+            steady the supply stays at the die. We analyze signal and power integrity on the die, in the
+            package and on the PCB, so these choices can be compared while they are still open.</p>
+
+          <h4 style="margin-top:26px">Signal integrity (SI)</h4>
+          <ul class="feature-list" style="margin-top:12px">
+            <li><b>Impedance</b> — characteristic impedance of traces, vias, bumps and TSVs, from die to board, and where the channel is mismatched.</li>
+            <li><b>Insertion loss and return loss</b> — S-parameters over frequency for die-to-die, package and PCB channels.</li>
+            <li><b>Crosstalk</b> — coupling from neighboring nets, and how much margin it takes at the receiver.</li>
+            <li><b>Eye diagrams and BER</b> — eye height, eye width and jitter at the receiver, and the margin left at your target bit error rate (BER).</li>
+          </ul>
+
+          <h4 style="margin-top:26px">Power integrity (PI)</h4>
+          <ul class="feature-list" style="margin-top:12px">
+            <li><b>PDN impedance Z(f)</b> — impedance of the power delivery network over frequency, from board to die, against your target, to find resonances and size decaps.</li>
+            <li><b>IR-drop on the main power rails</b> — voltage loss along the main rails of the PCB, the package and the die.</li>
+            <li><b>Power delivery closure</b> — decap budgeting and dynamic-IR-aware floorplanning.</li>
+          </ul>
+
+          <h4 style="margin-top:26px">PCB-level SI/PI with PCBStack</h4>
+          <ul class="feature-list" style="margin-top:12px">
+            <li><b>Board channels</b> — S-parameters with near-end and far-end crosstalk and via coupling, plus SPICE models of the critical nets for your own simulations.</li>
+            <li><b>Statistical and bit-stream eyes</b> — single-ended and differential nets with crosstalk, jitter and supply noise, checked at your target BER and against DDR3 masks for memory channels.</li>
+            <li><b>Drivers, receivers and equalization</b> — IBIS models for both ends of the channel, with FFE, CTLE and DFE.</li>
+            <li><b>Board power delivery</b> — DC IR-drop with the ground return, Z(f) at the device pins with your decaps, and the effect of supply noise on the eye.</li>
+          </ul>
+
+          <h4 style="margin-top:26px">Substrate and board materials</h4>
+          <ul class="feature-list" style="margin-top:12px">
+            <li><b>Laminates, glass types and more</b> — compare SI and PI results side by side for different laminate materials and glass types.</li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn-ghost btn-sm" href="whitepaper-sistack-3d-stack.html">3D stack SI paper →</a>
+            <a class="btn btn-ghost btn-sm" href="https://sheldonucr.github.io/raptor_io/#whitepapers" target="_blank" rel="noopener">GridStack papers ↗</a>
+          </div>
+        </div>
+        <aside>
+          <div class="metric-panel">
+            <div class="ttl">What we need from you</div>
+            <ul class="feature-list" style="margin-top:10px">
+              <li>Die, package and PCB layout, with the stack-up</li>
+              <li>Substrate and board material candidates, with dielectric constant and loss tangent if you have them</li>
+              <li>The nets, interfaces, data rates and target BER</li>
+              <li>Supply voltages, current profiles and decaps, with the BOM for a PCB</li>
+              <li>IBIS models of the drivers and receivers, if you have them</li>
+              <li>Your loss, crosstalk, IR-drop and target impedance limits</li>
+            </ul>
+          </div>
+          <div class="metric-panel" style="margin-top:16px">
+            <div class="ttl">What you get back</div>
+            <ul class="feature-list" style="margin-top:10px">
+              <li>Impedance, insertion loss, return loss and crosstalk results</li>
+              <li>S-parameter files and SPICE models of the critical nets</li>
+              <li>Eye diagrams and BER margins for the critical nets</li>
+              <li>PDN impedance Z(f) profiles against your target</li>
+              <li>IR-drop on the main power rails</li>
+              <li>Side-by-side comparison of materials</li>
+              <li>For a PCB, an HTML report with pass/fail eye margins</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </article>
+
     <article class="tool-detail" id="irem">
       <div class="head">
         <img class="logo" src="assets/img/metalstack.svg" alt="">
         <div class="title-block">
           <div class="domain eyebrow" style="margin:0 0 4px">Service · MetalStack and GridStack</div>
-          <h2>Power Integrity/IR/EM analysis and validation</h2>
+          <h2>IR/EM analysis and validation</h2>
           <div class="sub">See where your power grid loses margin and when it fails, across a 2.5D or 3D
             chiplet design.</div>
         </div>
@@ -169,15 +247,14 @@
       <div class="cols">
         <div>
           <p>In a 2.5D or 3D chiplet design, power delivery and heat run through the whole stack, so a
-            single-die view can miss where the grid loses margin. We perform power integrity, IR-drop and
+            single-die view can miss where the grid loses margin. We perform IR-drop and
             electromigration analysis and validation for these designs, with our new 3D EM analysis techniques from
             MetalStack and GridStack.</p>
           <ul class="feature-list" style="margin-top:20px">
-            <li><b>2.5D/3D chiplet validation</b> — power integrity, IR and EM analysis and validation with our new 3D EM analysis techniques.</li>
+            <li><b>2.5D/3D chiplet validation</b> — IR and EM analysis and validation with our new 3D EM analysis techniques.</li>
             <li><b>Coupled EM, TM and IR-drop</b> — solved together under your real thermal map and wire self-heating, not a uniform-die assumption.</li>
             <li><b>Lifetime as a distribution</b> — Monte Carlo time-to-failure on your extracted grids, with voltage drop tracked as the grid ages.</li>
-            <li><b>Transient IR-drop and power delivery closure</b> — full waveforms on million-node grids, decap budgeting and dynamic-IR-aware floorplanning.</li>
-            <li><b>Power impedance Z(f) analysis</b> — frequency-domain impedance of the power delivery network against your target impedance, to find resonances and size decaps.</li>
+            <li><b>Transient IR-drop</b> — full waveforms at the nodes you care about, on million-node grids.</li>
             <li><b>Accuracy checked against commercial tools</b> — worst-case IR drop within 0.6–1.6% of a commercial sign-off tool on a RISC core and an LPU accelerator.</li>
           </ul>
           <div class="btn-row">
@@ -192,14 +269,13 @@
               <li>Power grids from OpenROAD or your commercial EDA flow</li>
               <li>Switching-current waveforms and the nodes you care about</li>
               <li>A measured or simulated thermal map, if you have one</li>
-              <li>Your IR-drop, target impedance and lifetime limits</li>
+              <li>Your IR-drop and lifetime limits</li>
             </ul>
           </div>
           <div class="metric-panel" style="margin-top:16px">
             <div class="ttl">What you get back</div>
             <ul class="feature-list" style="margin-top:10px">
               <li>Voltage waveforms and IR-drop margins</li>
-              <li>Power impedance Z(f) profiles against your target</li>
               <li>Where damage forms, with time-to-failure distributions</li>
               <li>2D and 3D IR-drop maps</li>
               <li>Degraded netlists to feed back into your flow</li>
@@ -223,7 +299,7 @@
         <div>
           <h4>Share the design and the question</h4>
           <p>Your files, your operating conditions, and what you need to decide: peak temperature, warpage
-            limit, or the corners you are worried about.</p>
+            limit, signal or supply margin, or the corners you are worried about.</p>
         </div>
       </div>
       <div class="step reveal">
